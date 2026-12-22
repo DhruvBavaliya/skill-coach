@@ -1,0 +1,19 @@
+{
+  "name": "skill-coach",
+  "displayName": "Skill Coach",
+  "version": "0.1.3",
+  "description": "Start it when you need it: picks the right skills you already have installed for your task, uses them, and tells you why.",
+  "author": {
+    "name": "Dhruv Bavaliya"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "plugins",
+    "discovery",
+    "routing",
+    "productivity"
+  ],
+  "homepage": "https://github.com/DhruvBavaliya/skill-coach",
+  "repository": "https://github.com/DhruvBavaliya/skill-coach"
+}

@@ -1,0 +1,1 @@
+{"name":"corner-cafe","scripts":{"start":"python3 -m api.server"}}

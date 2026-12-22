@@ -1,0 +1,28 @@
+{
+  "description": "Does nothing until you run /skill-coach:use or /skill-coach:on",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/coach.py\" hook || python \"${CLAUDE_PLUGIN_ROOT}/scripts/coach.py\" hook || exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/coach.py\" hook || python \"${CLAUDE_PLUGIN_ROOT}/scripts/coach.py\" hook || exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

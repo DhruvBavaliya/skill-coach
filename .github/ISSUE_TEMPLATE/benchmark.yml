@@ -1,0 +1,12 @@
+name: Benchmark results
+description: Share a run of bench/live.py, good or bad
+labels: [benchmark]
+body:
+  - type: textarea
+    id: table
+    attributes: {label: "The table it printed"}
+    validations: {required: true}
+  - type: input
+    id: setup
+    attributes: {label: "Setup", placeholder: "about 100 skills, default model, macOS"}
+    validations: {required: true}
