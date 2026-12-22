@@ -1,0 +1,503 @@
+{
+ "note": "Prompts written before the router existed. Tune on 'dev' only; report 'test'.",
+ "dev": [
+  {
+   "kind": "direct",
+   "prompt": "Build a knowledge graph of this codebase",
+   "expect": [
+    "understand-anything:understand"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Run a WCAG accessibility audit on the checkout page",
+   "expect": [
+    "design:accessibility-review"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Create an onboarding guide for new developers joining this project",
+   "expect": [
+    "understand-anything:understand-onboard"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Watch this pull request until it is ready to merge",
+   "expect": [
+    "claude-mem:babysit"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Fix the formulas in this .xlsx spreadsheet",
+   "expect": [
+    "xlsx",
+    "anthropic-skills:xlsx"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Merge these three PDF files into one",
+   "expect": [
+    "pdf",
+    "anthropic-skills:pdf"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Generate a handoff file so a fresh session can continue",
+   "expect": [
+    "claude-mem:handoff"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Write UX copy for the empty state",
+   "expect": [
+    "design:ux-copy"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Implement this Figma design in SwiftUI",
+   "expect": [
+    "figma:figma-swiftui"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Create an MCP server in Python for our internal API",
+   "expect": [
+    "mcp-builder",
+    "anthropic-skills:mcp-builder"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "my friend gave me this project folder and I have no idea what is inside it",
+   "expect": [
+    "understand-anything:understand",
+    "claude-mem:learn-codebase",
+    "claude-mem:smart-explore",
+    "claude-mem:pathfinder",
+    "understand-anything:understand-onboard",
+    "understand-anything:understand-chat"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "my laptop is so slow lately and the fan is always loud",
+   "expect": [
+    "desktop-commander:computer-health-check"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "did we already fix this login bug some weeks ago?",
+   "expect": [
+    "claude-mem:mem-search"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "can someone who can't see well use this page?",
+   "expect": [
+    "design:accessibility-review"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "port 3000 says it is already in use, what do I do",
+   "expect": [
+    "desktop-commander:terminal"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I want to change the auth module but I'm scared of breaking other parts",
+   "expect": [
+    "understand-anything:understand-diff",
+    "understand-anything:understand-explain",
+    "understand-anything:understand",
+    "claude-mem:learn-codebase",
+    "claude-mem:smart-explore",
+    "claude-mem:pathfinder",
+    "understand-anything:understand-onboard",
+    "understand-anything:understand-chat"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "this feature is big, help me not lose track of what is done and what is left",
+   "expect": [
+    "planning-with-files:planning-with-files",
+    "planning-with-files:plan",
+    "claude-mem:make-plan",
+    "planning-with-files:pwf",
+    "planning-with-files:status"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "the chat is getting very long, I want to stop now and continue tomorrow",
+   "expect": [
+    "claude-mem:handoff"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "my landing page looks like every other AI made site",
+   "expect": [
+    "frontend-design:frontend-design",
+    "frontend-design",
+    "design:design-critique",
+    "claude-mem:design-is",
+    "anthropic-skills:frontend-design"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I talked to 12 students about the app, what are the main things they said?",
+   "expect": [
+    "design:research-synthesis"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "Claude can't see the tools I added yesterday",
+   "expect": [
+    "desktop-commander:ai-tools-setup"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "turn this report into something I can present to the class on slides",
+   "expect": [
+    "pptx",
+    "claude-mem:wowerpoint",
+    "anthropic-skills:pptx"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "we have 80 open issues and many are the same problem",
+   "expect": [
+    "claude-mem:oh-my-issues"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "what does this file actually do, line by line",
+   "expect": [
+    "understand-anything:understand-explain"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "the developer needs all the spacing and colours before he starts coding the screen",
+   "expect": [
+    "design:design-handoff"
+   ]
+  },
+  {
+   "kind": "none",
+   "prompt": "what is the capital of Australia",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "thanks, that is perfect",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "yes do it",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "write a birthday message for my sister",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "what is 18 percent of 2450",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "translate good morning to French",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "how long should I boil eggs",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "rename the variable x to count in this function",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "why is the sky blue",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "fix the typo in the second line",
+   "expect": []
+  }
+ ],
+ "test": [
+  {
+   "kind": "direct",
+   "prompt": "Explain this module in depth",
+   "expect": [
+    "understand-anything:understand-explain"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Analyze my git diff and tell me the risks",
+   "expect": [
+    "understand-anything:understand-diff"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Critique this mockup",
+   "expect": [
+    "design:design-critique"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Make a detailed implementation plan for this feature",
+   "expect": [
+    "claude-mem:make-plan",
+    "planning-with-files:planning-with-files",
+    "planning-with-files:plan"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Check the health of my computer",
+   "expect": [
+    "desktop-commander:computer-health-check"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Edit this Word document and accept the tracked changes",
+   "expect": [
+    "docx",
+    "anthropic-skills:docx"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Draw a sequence diagram of the login flow in FigJam",
+   "expect": [
+    "figma:figma-generate-diagram"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Set up backups for my memory database",
+   "expect": [
+    "claude-mem:backup-setup"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Organize my Obsidian vault and fix orphan notes",
+   "expect": [
+    "desktop-commander:obsidian-vault"
+   ]
+  },
+  {
+   "kind": "direct",
+   "prompt": "Write an interview guide for user research",
+   "expect": [
+    "design:user-research"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I just joined this team and the repo is huge, where do I start?",
+   "expect": [
+    "understand-anything:understand",
+    "claude-mem:learn-codebase",
+    "claude-mem:smart-explore",
+    "claude-mem:pathfinder",
+    "understand-anything:understand-onboard",
+    "understand-anything:understand-chat"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "there is no space left on my mac",
+   "expect": [
+    "desktop-commander:computer-health-check"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "how did we solve the database timeout last month?",
+   "expect": [
+    "claude-mem:mem-search"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "is the grey text on white too hard to read?",
+   "expect": [
+    "design:accessibility-review",
+    "design:design-critique"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "npm ERR! code ENOENT when I start the project",
+   "expect": [
+    "desktop-commander:terminal"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I changed 14 files today, what could I have broken?",
+   "expect": [
+    "understand-anything:understand-diff"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "this will take many days, write the steps somewhere so we don't forget",
+   "expect": [
+    "planning-with-files:planning-with-files",
+    "planning-with-files:plan",
+    "claude-mem:make-plan",
+    "planning-with-files:pwf"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "the buttons are different on every screen of our app",
+   "expect": [
+    "design:design-system",
+    "figma:figma-generate-library"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "what should the button say when the payment fails?",
+   "expect": [
+    "design:ux-copy"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I need to ask users about the café app but I don't know which questions",
+   "expect": [
+    "design:user-research"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I have hundreds of notes everywhere and my agent can't find anything in them",
+   "expect": [
+    "desktop-commander:knowledge-base",
+    "desktop-commander:obsidian-vault"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "pull the numbers out of this scanned invoice",
+   "expect": [
+    "pdf",
+    "pdf-reading",
+    "anthropic-skills:pdf",
+    "anthropic-skills:pdf-reading"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "where did all my tokens go this week?",
+   "expect": [
+    "explain-usage",
+    "claude-mem:agent-cost-report",
+    "anthropic-skills:explain-usage"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "show me how the main business processes flow through this system",
+   "expect": [
+    "understand-anything:understand-domain",
+    "claude-mem:pathfinder"
+   ]
+  },
+  {
+   "kind": "indirect",
+   "prompt": "I keep telling you the same steps every time, can you just remember how to do it as a command",
+   "expect": [
+    "skill-creator",
+    "anthropic-skills:skill-creator"
+   ]
+  },
+  {
+   "kind": "none",
+   "prompt": "who won the world cup in 2018",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "ok continue",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "great work",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "suggest a name for my dog",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "convert 30 celsius to fahrenheit",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "what time is it in Tokyo",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "give me a recipe for dal",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "add a semicolon at the end of line 12",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "is it going to rain tomorrow",
+   "expect": []
+  },
+  {
+   "kind": "none",
+   "prompt": "write a short poem about winter",
+   "expect": []
+  }
+ ]
+}

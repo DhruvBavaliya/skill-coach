@@ -1,0 +1,14 @@
+{
+  "name": "skill-coach",
+  "owner": {
+    "name": "edgeneuron"
+  },
+  "description": "Skill Coach: use the skills you already installed",
+  "plugins": [
+    {
+      "name": "skill-coach",
+      "source": "./",
+      "description": "Picks the right installed skills for your task, uses them, and tells you why."
+    }
+  ]
+}

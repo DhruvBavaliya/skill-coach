@@ -1,0 +1,19 @@
+name: Wrong skill
+description: The coach chose the wrong skill, or missed a good one
+labels: [wrong-pick]
+body:
+  - type: textarea
+    id: prompt
+    attributes: {label: "What did you type?", description: "Remove anything private."}
+    validations: {required: true}
+  - type: input
+    id: got
+    attributes: {label: "What did it choose?"}
+    validations: {required: true}
+  - type: input
+    id: want
+    attributes: {label: "What should it have chosen?"}
+    validations: {required: true}
+  - type: dropdown
+    id: where
+    attributes: {label: "Where?", options: [Claude Code, Cowork, Claude chat]}
